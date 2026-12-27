@@ -1,0 +1,5 @@
+# 生成过程存证体积大且含账号信息，只保留目录；要公开仓库时不要提交这些
+proofs/*
+!proofs/.gitkeep
+.DS_Store
+*.tmp
